@@ -1,8 +1,8 @@
 # 📂 SD Card — Anton Retro Wii Mod Setup
 
-> 📖 Full guide: [How to Homebrew Your Wii](https://www.antonretro.com/guides/homebrew-channel) | [Setup USB Loader GX](https://www.antonretro.com/guides/usb-loader-gx)
+> 📺 Follow the full video: [Ultimate USB Loader GX Guide — Anton Retro](https://www.youtube.com/watch?v=UPBXGk_A5fQ)
 
-Copy the **contents of this folder** to the **root of your SD card**.
+Copy the **contents of this folder** to the **root of your SD card** (`[03:32]` in the video).
 
 ## 📁 Folder Structure
 
@@ -11,28 +11,27 @@ SD Card Root (/)
 ├── apps/
 │   ├── USB_Loader_GX/       ← Main Wii game launcher
 │   ├── Nintendont/           ← GameCube game loader
-│   ├── d2x_cIOS_Installer/   ← REQUIRED: Install cIOS first!
-│   ├── WAD_Manager/          ← Install WAD files (channels/IOS)
+│   ├── d2x_cIOS_Installer/   ← REQUIRED: Install this FIRST!
+│   ├── Multi_Mod_Manager/    ← Installs USB Loader GX as a Wii channel
+│   ├── WAD_Manager/          ← Install WAD files (WiiWare, channels)
 │   ├── Priiloader/           ← Boot protection & hacks
-│   └── BootMii/              ← NAND backup tool (do this first!)
-├── wad/
-│   ├── cIOS/                 ← d2x cIOS WADs go here
-│   └── channels/             ← Custom channel WADs
-└── private/
-    └── wii/title/            ← LetterBomb exploit files go here
+│   └── BootMii/              ← NAND backup — do this before everything!
+└── wad/
+    ├── cIOS/                 ← d2x cIOS WADs (slots 249, 250, 251)
+    └── channels/             ← USB Loader GX channel WAD + others
 ```
 
-## ⚠️ Installation Order (IMPORTANT!)
+## ⚠️ Installation Order (IMPORTANT — follow the video!)
 
-Follow this order exactly — skipping steps will cause issues:
-
-1. **Run the Wii exploit** (LetterBomb or str2hax) to install Homebrew Channel
-2. **Install BootMii** — back up your NAND immediately!
-3. **Run d2x cIOS Installer** — installs IOS 249 & 250 (needed for USB)
-4. **Install Priiloader** — protects against bricks
-5. **Launch USB Loader GX** and configure your USB drive
-6. **Launch Nintendont** for GameCube games
+| Step | App | Video Timestamp |
+|------|-----|----------------|
+| 1 | Install Homebrew Channel (exploit your Wii first) | `[00:07]` |
+| 2 | Run **BootMii** — back up your NAND! | Before anything |
+| 3 | Run **d2x cIOS Installer** — install slots 249, 250, 251 | `[04:32]` |
+| 4 | Launch **USB Loader GX** — plug USB into bottom port | `[11:10]` |
+| 5 | Use **Multi Mod Manager** to install USB Loader GX channel | `[13:17]` |
+| 6 | (Optional) Dump NAND and install WiiWare via USB Loader GX | `[14:52]` |
 
 ## 📥 What to Download
 
-See the `DOWNLOADS/` folder in the root of this package for a full list of download links.
+See the [apps/README.md](apps/README.md) for all download links.

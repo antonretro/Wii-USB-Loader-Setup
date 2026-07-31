@@ -1,27 +1,43 @@
 # 📦 wad/ — WAD Files (SD Card)
 
-WAD files are installable packages for the Wii — channels, IOS patches, and more. Use **WAD Manager** from the Homebrew Channel to install them.
+WAD files are installable packages for the Wii — channels, IOS patches, WiiWare titles, and more.
+
+> 📺 See the WiiWare & NAND section: [Anton Retro's Guide at 14:52](https://www.youtube.com/watch?v=UPBXGk_A5fQ&t=892)
 
 ## Subfolders
 
 ### ⚙️ cIOS/
 Place your **d2x cIOS WAD files** here. These are the custom IOS patches required for USB loading.
 
-Required WADs (download via d2x cIOS Installer app — it fetches them automatically):
-- `IOS56-64-v5661.wad` → installs to slot 249
-- `IOS57-64-v5918.wad` → installs to slot 250
+The d2x cIOS Installer fetches them automatically from Nintendo's servers. Install in this order:
 
-> ⚠️ You don't need to manually place WADs here if using the d2x cIOS Installer app — it downloads them from Nintendo's servers automatically.
+| Install Slot | Base IOS | What it enables |
+|---|---|---|
+| **249** | 57 | Wii game loading (primary) |
+| **250** | 56 | Wii game loading (secondary) |
+| **251** | 38 | WiiWare & older IOS support |
 
 ### 📺 channels/
-Place optional **channel WAD files** here to install them as channels on your Wii home menu.
+Place **channel WAD files** here to install them via Multi Mod Manager or WAD Manager.
 
-Popular channels:
-- **USB Loader GX Channel** — launch USB Loader GX without needing SD card
-- **Homebrew Channel** — already installed via exploit
-- **Priiloader** — system-level protection
+Recommended channel WADs:
+| WAD | Description |
+|-----|-------------|
+| `USB_Loader_GX.wad` | Launch USB Loader GX straight from the Wii home menu |
+| `WiiMC.wad` | Media player channel (optional) |
 
-> 🔗 Find WAD files at trusted homebrew sites. Never install WADs from unverified sources.
+> 💡 Use **Multi Mod Manager** (`SD:/apps/Multi_Mod_Manager/`) to install channel WADs from this folder.
 
-## ⚠️ Warning
-Only install WADs you trust. Installing incorrect or corrupt WADs can brick your Wii. Always have a BootMii NAND backup first!
+## 🎮 WiiWare & NAND Emulation (Advanced)
+
+To play WiiWare titles from USB:
+
+1. In **USB Loader GX**, go to **Settings → NAND Settings**
+2. Select **Dump NAND** → saves to your SD card
+3. Use **WAD Manager** to install WiiWare `.wad` files to your USB drive's emulated NAND
+4. Launch WiiWare titles from USB Loader GX like any other game
+
+> ⚠️ Always back up your real NAND with **BootMii** before doing any NAND emulation.
+
+## ⚠️ Safety Warning
+Only install WADs you trust. Incorrect WADs can brick your Wii. Always have a BootMii NAND backup first!
